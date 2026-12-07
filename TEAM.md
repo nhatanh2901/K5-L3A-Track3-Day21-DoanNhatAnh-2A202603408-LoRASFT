@@ -4,7 +4,7 @@ Tên nhóm: Cá nhân · Lớp: L3A · Repo: K5-L3A-Track3-Day21-DoanNhatAnh-2A2
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Đoàn Nhật Anh (trưởng nhóm) | 2A202603408 | Thực hiện toàn bộ CP1–CP4 | chưa |
+| 1 | Đoàn Nhật Anh (trưởng nhóm) | 2A202603408 | Thực hiện toàn bộ CP1–CP4 | Đã nộp |
 
 # Cá nhân
 
